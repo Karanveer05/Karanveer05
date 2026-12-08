@@ -73,23 +73,66 @@ class KaranveerSingh:
 
 ## 📌 Featured Projects
 
-### 🤖 [JARVIS-LV](https://github.com/Karanveer05/JARVIS-LV): Voice AI Assistant for Your PC
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-<a href="https://github.com/Karanveer05/JARVIS-LV"><img align="right" width="420" src="https://raw.githubusercontent.com/Karanveer05/JARVIS-LV/main/docs/images/chat.png" alt="JARVIS-LV screenshot" /></a>
+### 🤖 [JARVIS-LV](https://github.com/Karanveer05/JARVIS-LV)
 
-A real-time voice assistant that **hears, sees, speaks and controls your computer**, and keeps working **offline**.
+A real-time voice AI assistant that **hears, sees, speaks and controls your computer**, even offline.
 
-- 🎙️ Real-time voice over the Gemini Live API
-- 📴 Offline mode with Whisper / Vosk speech
-- 🧰 46 tools: apps, files, timers, notes, Spotify, screenshots
+- 🎙️ Real-time voice over Gemini Live API
+- 📴 Offline mode with Whisper / Vosk
+- 🧰 46 built-in tools
 - ✅ Confirmation gate for risky actions
-- 📦 One-file portable Windows installer
+- 📦 Portable Windows installer
 
 `Python` `Gemini Live` `PyQt6` `Vosk` `Whisper`
 
-<a href="https://github.com/Karanveer05/JARVIS-LV"><img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="View JARVIS-LV" /></a>
+<a href="https://github.com/Karanveer05/JARVIS-LV">
+  <img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
 
-<br clear="right">
+</td>
+<td width="50%" align="center" valign="middle">
+  <a href="https://github.com/Karanveer05/JARVIS-LV">
+    <img width="420" src="https://raw.githubusercontent.com/Karanveer05/JARVIS-LV/main/docs/images/chat.png">
+  </a>
+</td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🎓 [Campus Management Application](https://github.com/Karanveer05/Campus-Management-Application)
+
+A centralized, role-based academic management platform for Owners, Teachers and Students.
+
+- 👥 Role-based dashboards
+- 📅 Attendance management
+- 📊 Internal marks management
+- 📝 Assignment management
+- 🏫 Departmental operations
+- 🔐 Role-based access control
+
+`Full Stack` `Web Application` `EdTech`
+
+<a href="https://github.com/Karanveer05/Campus-Management-Application">
+  <img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center" valign="middle">
+  <a href="https://github.com/Karanveer05/Campus-Management-Application">
+    <img width="420" src="https://raw.githubusercontent.com/Karanveer05/Campus-Management-Application/main/student%20project/screenshorts/Student%20screenshorts/Screenshot%202026-12-07%20102513.png">
+  </a>
+</td>
+  </tr>
+</table>
+
 
 <table>
 <tr>
@@ -165,16 +208,6 @@ Recommends movies using **NLP and semantic similarity** on titles, genres and de
 </td>
 </tr>
 </table>
-
----
-
-
-
----
-
-
-
-
 
 ---
 
